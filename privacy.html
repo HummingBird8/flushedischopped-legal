@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — flushedischopped</title>
+<style>
+:root{color-scheme:light dark}body{font:16px/1.65 system-ui,sans-serif;max-width:850px;margin:40px auto;padding:0 20px}
+h1,h2{line-height:1.2}a{color:#6ea8fe}small,.muted{opacity:.75}li{margin:.35rem 0}
+</style>
+</head>
+<body>
+<p><a href="index.html">flushedischopped</a> · <a href="terms.html">Terms of Service</a></p>
+<h1>Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 27, 2026</p>
+<p>This Privacy Policy explains what information may be processed by <strong>flushedischopped</strong> (“the Service”), why it is used, and which third parties may receive it. It is based on the source code supplied for review. The operator should update it whenever the software’s behavior changes.</p>
+
+<h2>1. Information the Service may process</h2>
+<ul>
+<li><strong>Discord account identifiers:</strong> Discord user IDs are used to check command permissions and associate premium-key records with users.</li>
+<li><strong>Server and role information:</strong> Server membership, channel context, and role information may be checked to decide whether a command is allowed.</li>
+<li><strong>Messages and commands:</strong> The bot receives message events and reads command text in the channels where its handlers operate. The reviewed source did not show a message-deletion command.</li>
+<li><strong>Premium access information:</strong> Generated keys, claimed keys, HWIDs, and timestamps associated with key generation may be stored in local JSON files and sent to the key-management service.</li>
+<li><strong>Local device information and activity:</strong> The supporting software may read a locally stored IP address to open a WebSocket connection and may request a process list or interact with local files when authorized commands are used.</li>
+<li><strong>FunPay session/request data:</strong> The reviewed source sends periodic requests to FunPay and includes session cookies and request headers. This may expose account/session information to the running program and FunPay.</li>
+<li><strong>Technical logs:</strong> Command text and request results may be printed to the local console.</li>
+</ul>
+
+<h2>2. How information is used</h2>
+<p>Information is used to operate the bot, enforce command permissions, generate and manage access keys, associate keys with HWIDs, communicate with supporting services, and carry out the local operations requested by authorized commands.</p>
+
+<h2>3. Sharing and third-party services</h2>
+<p>Information may be transmitted to or processed by:</p>
+<ul>
+<li><strong>Discord:</strong> for bot operation and Discord API interactions.</li>
+<li><strong>Key-management service:</strong> the source references <code>key-sys-server.vercel.app</code> for key generation, claiming, and HWID removal. HWIDs and access-key data are included in relevant requests.</li>
+<li><strong>FunPay:</strong> the source periodically sends requests to FunPay using configured session information.</li>
+<li><strong>Local supporting software:</strong> a WebSocket connection is opened to the IP address stored in a local file.</li>
+</ul>
+<p>These third parties have their own privacy practices. Review their policies before using the Service.</p>
+
+<h2>4. Storage and retention</h2>
+<p>The reviewed source stores key-related records and generation timestamps in local JSON files. It does not establish a complete retention schedule or explain how long third-party services retain request data. The operator should define retention periods, secure local files, and delete records when they are no longer needed, subject to applicable obligations.</p>
+
+<h2>5. Security</h2>
+<p>The operator should protect bot tokens, session cookies, API credentials, access keys, and local data; restrict access to the machine running the Service; and rotate credentials immediately if they are exposed. No method of storage or transmission is guaranteed to be completely secure.</p>
+
+<h2>6. Your choices and requests</h2>
+<p>For questions or requests concerning information associated with your Discord account, contact the operator using the contact details below. The operator will assess and respond to requests as required by applicable law. Some records may need to be retained for security, operational, or legal reasons.</p>
+
+<h2>7. Children</h2>
+<p>The Service is not intended for use where its operation would violate applicable age requirements or laws. Users should follow Discord’s minimum-age requirements and the laws applicable in their location.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>This Policy may be updated to reflect changes to the Service or applicable requirements. The effective date above will be revised when a new version is published.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy questions or requests, contact the operator through: <strong>[ADD A CONTACT EMAIL OR DISCORD CONTACT]</strong>.</p>
+<p class="muted"><small>This document is a general-purpose draft, not legal advice. Confirm the actual data flows, hosting arrangements, retention periods, contact details, and applicable legal requirements before publishing.</small></p>
+</body></html>
